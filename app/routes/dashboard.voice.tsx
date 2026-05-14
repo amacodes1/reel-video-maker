@@ -28,7 +28,7 @@ export default function VoiceStudio() {
             >
               <div className="flex items-center gap-3">
                 <div
-                  className={`h-12 w-12 rounded-full bg-gradient-to-br ${v.color} grid place-items-center`}
+                  className={`h-12 w-12 rounded-full bg-linear-to-br ${v.color} grid place-items-center`}
                 >
                   <Mic className="h-5 w-5 text-white" />
                 </div>

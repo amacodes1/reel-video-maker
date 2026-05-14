@@ -89,7 +89,7 @@ export default function VideoEditor() {
 
       <div className="flex-1 flex min-h-0">
         {/* Left assets */}
-        <aside className="w-[230px] border-r border-border bg-sidebar flex flex-col shrink-0">
+        <aside className="w-57.5 border-r border-border bg-sidebar flex flex-col shrink-0">
           <div className="p-3 grid grid-cols-3 gap-1">
             {[
               { i: ImageIcon, l: "Media" },
@@ -125,10 +125,10 @@ export default function VideoEditor() {
         <div className="flex-1 flex flex-col bg-black/30 min-w-0">
           <div className="flex-1 grid place-items-center p-6 overflow-hidden">
             <div
-              className="relative aspect-[9/16] h-full max-h-full rounded-2xl overflow-hidden border border-border shadow-elegant"
+              className="relative aspect-9/16 h-full max-h-full rounded-2xl overflow-hidden border border-border shadow-elegant"
               style={{ background: "linear-gradient(135deg,#7c3aed,#1e293b)" }}
             >
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-black/40" />
+              <div className="absolute inset-0 bg-linear-to-t from-black/70 via-transparent to-black/40" />
               <div className="absolute top-6 left-1/2 -translate-x-1/2 px-3 py-1 rounded-full glass text-[10px]">
                 9:16 · 1080×1920
               </div>
@@ -179,7 +179,7 @@ export default function VideoEditor() {
         </div>
 
         {/* Right settings */}
-        <aside className="w-[280px] border-l border-border bg-sidebar p-4 space-y-4 overflow-y-auto shrink-0">
+        <aside className="w-70 border-l border-border bg-sidebar p-4 space-y-4 overflow-y-auto shrink-0">
           <div>
             <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-2">
               Caption
@@ -238,7 +238,7 @@ export default function VideoEditor() {
       </div>
 
       {/* Timeline */}
-      <div className="h-[210px] border-t border-border bg-sidebar shrink-0 flex flex-col">
+      <div className="h-52.5 border-t border-border bg-sidebar shrink-0 flex flex-col">
         <div className="h-9 border-b border-border flex items-center justify-between px-3">
           <div className="flex items-center gap-1">
             <Button variant="ghost" size="sm">
@@ -300,7 +300,7 @@ export default function VideoEditor() {
                 {track.clips.map((c) => (
                   <div
                     key={c.id}
-                    className={`absolute inset-y-1 rounded-md bg-gradient-to-r ${c.color} text-[10px] text-white px-2 flex items-center cursor-pointer hover:shadow-glow-sm transition border border-white/10`}
+                    className={`absolute inset-y-1 rounded-md bg-linear-to-r ${c.color} text-[10px] text-white px-2 flex items-center cursor-pointer hover:shadow-glow-sm transition border border-white/10`}
                     style={{ left: `${c.x}%`, width: `${c.w}%` }}
                   >
                     <span className="truncate">{c.name}</span>

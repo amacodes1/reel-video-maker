@@ -228,10 +228,10 @@ export default function DashboardHome() {
             {projects.slice(0, 6).map((p) => (
               <div
                 key={p.id}
-                className="group relative aspect-[9/16] rounded-xl overflow-hidden border border-border"
+                className="group relative aspect-9/16 rounded-xl overflow-hidden border border-border"
                 style={{ background: p.thumbnail }}
               >
-                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
+                <div className="absolute inset-0 bg-linear-to-t from-black/80 via-black/10 to-transparent" />
                 <div className="absolute top-2 left-2 px-1.5 py-0.5 rounded-full glass text-[10px] capitalize">
                   {p.status}
                 </div>
@@ -290,10 +290,10 @@ export default function DashboardHome() {
           {templates.slice(0, 6).map((t) => (
             <div
               key={t.id}
-              className="aspect-[9/16] rounded-xl border border-border overflow-hidden relative"
+              className="aspect-9/16 rounded-xl border border-border overflow-hidden relative"
               style={{ background: t.gradient }}
             >
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-linear-to-t from-black/80 via-transparent to-transparent" />
               <div className="absolute bottom-2 left-2 right-2">
                 <p className="text-[11px] text-white truncate">{t.title}</p>
                 <p className="text-[9px] text-white/60">

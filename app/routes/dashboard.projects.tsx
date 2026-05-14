@@ -46,10 +46,10 @@ export default function ProjectsPage() {
             className="group rounded-2xl border border-border bg-gradient-surface overflow-hidden shadow-card hover:border-primary/40 transition"
           >
             <div
-              className="aspect-[9/16] relative"
+              className="aspect-9/16 relative"
               style={{ background: p.thumbnail }}
             >
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-linear-to-t from-black/80 via-transparent to-transparent" />
               <div className="absolute top-3 left-3 flex gap-1.5">
                 <span
                   className={`px-2 py-0.5 rounded-full text-[10px] font-medium capitalize ${statusColor[p.status]}`}

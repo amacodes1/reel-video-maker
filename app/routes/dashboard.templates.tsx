@@ -56,10 +56,10 @@ export default function TemplatesPage() {
             className="group rounded-2xl border border-border bg-gradient-surface overflow-hidden hover:border-primary/40 transition shadow-card"
           >
             <div
-              className="aspect-[9/16] relative"
+              className="aspect-9/16 relative"
               style={{ background: t.gradient }}
             >
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-linear-to-t from-black/80 via-transparent to-transparent" />
               <div className="absolute top-3 left-3 px-2 py-0.5 rounded-full glass text-[10px]">
                 {t.category}
               </div>

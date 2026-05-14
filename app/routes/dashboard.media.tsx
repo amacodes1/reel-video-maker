@@ -88,7 +88,7 @@ export default function MediaLibrary() {
             className="group aspect-square rounded-xl border border-border overflow-hidden relative"
             style={{ background: it.gradient }}
           >
-            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent" />
+            <div className="absolute inset-0 bg-linear-to-t from-black/80 via-transparent to-transparent" />
             <div className="absolute bottom-2 left-2 right-2">
               <p className="text-[11px] text-white truncate">{it.label}</p>
               <p className="text-[9px] text-white/60 uppercase">{it.type}</p>

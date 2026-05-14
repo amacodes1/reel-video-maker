@@ -118,7 +118,7 @@ export default function CreateFlow() {
           initial={{ opacity: 0, x: 30 }}
           animate={{ opacity: 1, x: 0 }}
           exit={{ opacity: 0, x: -30 }}
-          className="rounded-2xl border border-border bg-gradient-surface p-8 shadow-card min-h-[360px]"
+          className="rounded-2xl border border-border bg-gradient-surface p-8 shadow-card min-h-90"
         >
           {step === 0 && (
             <Selector
@@ -171,7 +171,7 @@ export default function CreateFlow() {
                     className="flex items-center gap-3 rounded-xl border border-border bg-card/40 p-3 hover:border-primary/50 transition text-left"
                   >
                     <div
-                      className={`h-10 w-10 rounded-full bg-gradient-to-br ${v.color}`}
+                      className={`h-10 w-10 rounded-full bg-linear-to-br ${v.color}`}
                     />
                     <div className="flex-1">
                       <p className="font-medium text-sm">{v.name}</p>
@@ -202,7 +202,7 @@ export default function CreateFlow() {
               <p className="text-sm text-muted-foreground mt-1">
                 Hook score 92 · Retention 88 · CTR 6.4%
               </p>
-              <div className="mt-5 space-y-3 max-h-[260px] overflow-y-auto pr-2">
+              <div className="mt-5 space-y-3 max-h-65 overflow-y-auto pr-2">
                 {[
                   "[Scene 1 · Hook] Did you know 90% of new investors lose money in their first year?",
                   "[Scene 2] Mistake one: chasing every viral coin on TikTok.",

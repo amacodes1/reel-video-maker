@@ -56,7 +56,7 @@ export default function TeamPage() {
                   <td className="px-5 py-4">
                     <div className="flex items-center gap-3">
                       <div
-                        className={`h-9 w-9 rounded-full bg-gradient-to-br ${m.color} grid place-items-center text-xs font-semibold`}
+                        className={`h-9 w-9 rounded-full bg-linear-to-br ${m.color} grid place-items-center text-xs font-semibold`}
                       >
                         {m.initials}
                       </div>

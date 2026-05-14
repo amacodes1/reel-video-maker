@@ -65,7 +65,7 @@ export default function Scheduler() {
             className="flex items-center gap-2 px-3 py-1.5 rounded-full border border-border bg-card/40 text-xs"
           >
             <div
-              className={`h-2 w-2 rounded-full bg-gradient-to-br ${p.color}`}
+              className={`h-2 w-2 rounded-full bg-linear-to-br ${p.color}`}
             />{" "}
             {p.name}
           </div>
@@ -100,7 +100,7 @@ export default function Scheduler() {
             return (
               <div
                 key={i}
-                className={`min-h-[96px] rounded-lg border p-2 text-xs ${valid ? "border-border bg-card/30 hover:border-primary/30 transition" : "border-transparent"}`}
+                className={`min-h-24 rounded-lg border p-2 text-xs ${valid ? "border-border bg-card/30 hover:border-primary/30 transition" : "border-transparent"}`}
               >
                 {valid && <p className="text-muted-foreground">{day}</p>}
                 {ev?.map((e, k) => {
@@ -108,7 +108,7 @@ export default function Scheduler() {
                   return (
                     <div
                       key={k}
-                      className={`mt-1.5 rounded-md px-1.5 py-1 text-[10px] text-white bg-gradient-to-r ${p.color}`}
+                      className={`mt-1.5 rounded-md px-1.5 py-1 text-[10px] text-white bg-linear-to-r ${p.color}`}
                     >
                       <p className="font-medium truncate">{e.title}</p>
                       <p className="opacity-80">{e.time}</p>
