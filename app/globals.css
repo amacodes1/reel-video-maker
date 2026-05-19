@@ -2,8 +2,71 @@
 @import "tw-animate-css";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --radius: 0.875rem;
+
+  /* Light theme — clean off-white backgrounds with the same accent palette */
+  --background: oklch(0.985 0.004 270);
+  --foreground: oklch(0.2 0.02 270);
+
+  --surface: oklch(1 0 0);
+  --surface-elevated: oklch(0.96 0.01 270);
+
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.2 0.02 270);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.2 0.02 270);
+
+  --primary: oklch(0.62 0.2 290);
+  --primary-foreground: oklch(0.99 0.005 270);
+  --glow: oklch(0.68 0.22 285);
+
+  --secondary: oklch(0.95 0.01 270);
+  --secondary-foreground: oklch(0.2 0.02 270);
+
+  --muted: oklch(0.94 0.01 270);
+  --muted-foreground: oklch(0.5 0.02 270);
+
+  --accent: oklch(0.92 0.02 250);
+  --accent-foreground: oklch(0.2 0.02 270);
+
+  --destructive: oklch(0.64 0.22 25);
+  --destructive-foreground: oklch(0.99 0.005 270);
+
+  --success: oklch(0.54 0.16 155);
+  --warning: oklch(0.74 0.16 75);
+
+  --border: oklch(0.88 0.01 270);
+  --input: oklch(0.9 0.01 270);
+  --ring: oklch(0.62 0.2 290);
+
+  --chart-1: oklch(0.62 0.2 290);
+  --chart-2: oklch(0.58 0.2 250);
+  --chart-3: oklch(0.57 0.15 200);
+  --chart-4: oklch(0.54 0.16 155);
+  --chart-5: oklch(0.74 0.16 75);
+
+  --sidebar: oklch(0.99 0.003 270);
+  --sidebar-foreground: oklch(0.2 0.02 270);
+  --sidebar-primary: oklch(0.62 0.2 290);
+  --sidebar-primary-foreground: oklch(0.99 0.005 270);
+  --sidebar-accent: oklch(0.95 0.01 270);
+  --sidebar-accent-foreground: oklch(0.2 0.02 270);
+  --sidebar-border: oklch(0.88 0.01 270);
+  --sidebar-ring: oklch(0.62 0.2 290);
+
+  /* Reusable design tokens */
+  --gradient-primary: linear-gradient(135deg, oklch(0.62 0.2 290), oklch(0.58 0.2 250));
+  --gradient-glow: radial-gradient(60% 60% at 50% 0%, oklch(0.62 0.2 290 / 0.2), transparent 70%);
+  --gradient-hero: radial-gradient(80% 60% at 50% -10%, oklch(0.82 0.06 285 / 0.45), transparent 60%),
+    radial-gradient(50% 40% at 80% 30%, oklch(0.8 0.05 220 / 0.35), transparent 60%),
+    linear-gradient(180deg, oklch(0.985 0.004 270) 0%, oklch(0.97 0.005 270) 100%);
+  --gradient-surface: linear-gradient(180deg, oklch(1 0 0 / 0.95), oklch(0.97 0.01 270 / 0.95));
+  --gradient-border: linear-gradient(135deg, oklch(0.62 0.2 290 / 0.25), oklch(0.58 0.2 250 / 0.12));
+
+  --shadow-glow: 0 0 60px -12px oklch(0.62 0.2 290 / 0.2);
+  --shadow-glow-sm: 0 0 24px -6px oklch(0.62 0.2 290 / 0.18);
+  --shadow-elegant: 0 20px 60px -20px oklch(0 0 0 / 0.14), 0 8px 24px -8px oklch(0 0 0 / 0.08);
+  --shadow-card: 0 1px 0 0 oklch(1 0 0 / 0.8) inset, 0 8px 24px -10px oklch(0 0 0 / 0.08);
 }
 
 @theme inline {
@@ -11,13 +74,6 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
@@ -78,7 +134,12 @@ body {
   --color-sidebar-ring: var(--sidebar-ring);
 }
 
-:root {
+
+html {
+  color-scheme: light;
+}
+
+.dark {
   --radius: 0.875rem;
 
   /* Dark luxury theme — black backgrounds, charcoal surfaces, purple/blue accents */
@@ -146,18 +207,12 @@ body {
   --shadow-card: 0 1px 0 0 oklch(1 0 0 / 0.04) inset, 0 8px 24px -10px oklch(0 0 0 / 0.5);
 }
 
-.dark {
-  /* Same as :root — dark first */
-  --background: oklch(0.13 0.015 270);
-  --foreground: oklch(0.98 0.005 270);
-}
-
 @layer base {
   * {
     border-color: var(--color-border);
   }
 
-  html {
+  html.dark {
     color-scheme: dark;
   }
 
@@ -228,16 +283,16 @@ body {
 
   .glass {
     background: oklch(0.18 0.02 270 / 0.55);
-    backdrop-filter: blur(20px) saturate(140%);
     -webkit-backdrop-filter: blur(20px) saturate(140%);
-    border: 1px solid oklch(1 0 0 / 0.06);
+    backdrop-filter: blur(20px) saturate(140%);
+    border: 1px solid rgb(255 255 255 / 0.06);
   }
 
   .glass-strong {
     background: oklch(0.16 0.02 270 / 0.75);
-    backdrop-filter: blur(28px) saturate(160%);
     -webkit-backdrop-filter: blur(28px) saturate(160%);
-    border: 1px solid oklch(1 0 0 / 0.08);
+    backdrop-filter: blur(28px) saturate(160%);
+    border: 1px solid rgb(255 255 255 / 0.08);
   }
 
   .border-gradient {

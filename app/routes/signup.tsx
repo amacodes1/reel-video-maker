@@ -14,6 +14,7 @@ export default function SignupPage() {
         { label: "Password", type: "password", placeholder: "Min 8 characters" },
       ]}
       cta="Create account"
+      isSignup
       footer={
         <>
           Already have an account?{' '}
