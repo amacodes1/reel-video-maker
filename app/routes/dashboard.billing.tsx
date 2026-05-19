@@ -135,7 +135,7 @@ export default function Billing() {
                 <div className="flex items-center gap-3">
                   <span>{i.amount}</span>
                   <span className="text-success text-xs">{i.status}</span>
-                  <button className="text-muted-foreground hover:text-foreground">
+                  <button title="download" className="text-muted-foreground hover:text-foreground">
                     <Download className="h-4 w-4" />
                   </button>
                 </div>

@@ -54,6 +54,7 @@ export default function Settings() {
                   {l}
                 </label>
                 <input
+                  title="enter changes"
                   defaultValue={v}
                   className="mt-1.5 w-full h-10 rounded-lg bg-input/60 border border-border px-3 text-sm focus:outline-none focus:ring-2 focus:ring-ring/40"
                 />
@@ -70,5 +71,3 @@ export default function Settings() {
     </div>
   );
 }
-
-

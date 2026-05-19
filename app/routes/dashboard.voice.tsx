@@ -91,7 +91,7 @@ export default function VoiceStudio() {
         ))}
         <div>
           <p className="text-xs text-muted-foreground mb-1.5">Accent</p>
-          <select className="w-full rounded-lg bg-input/60 border border-border p-2 text-sm">
+          <select title="select accent" className="w-full rounded-lg bg-input/60 border border-border p-2 text-sm">
             <option>US English</option>
             <option>UK English</option>
             <option>Australian</option>

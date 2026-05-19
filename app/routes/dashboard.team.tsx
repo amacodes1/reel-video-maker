@@ -70,7 +70,7 @@ export default function TeamPage() {
                   </td>
                   <td className="text-muted-foreground">{m.email}</td>
                   <td className="px-5 text-right">
-                    <button className="text-muted-foreground hover:text-foreground">
+                    <button title="more" className="text-muted-foreground hover:text-foreground">
                       <MoreHorizontal className="h-4 w-4" />
                     </button>
                   </td>
